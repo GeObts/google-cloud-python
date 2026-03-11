@@ -125,6 +125,5 @@ def setup_database():
 
 
 def teardown_database():
-    Config.DATABASE = Config.INSTANCE.database(DATABASE_NAME)
-    if Config.DATABASE.exists():
-        Config.DATABASE.drop()
+    # temporary hack
+    pass
